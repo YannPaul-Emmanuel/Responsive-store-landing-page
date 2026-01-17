@@ -1,0 +1,57 @@
+/* Couleurs */
+:root {
+    --gold: #e0b116; /* Jaune or doré */
+    --dark: #000000;
+}
+
+/* Global */
+
+body {
+    padding-top: 75px; /* Espace pour la navbar fixe */
+    font-family: 'Segoe UI', sans-serif;
+}
+
+/* Texte or */
+
+.text-gold {
+    color: var(--gold);
+}
+
+/* Boutons or */
+
+.btn-gold {
+    background-color: var(--gold);
+    color: #000;
+    border: none;
+}
+
+.btn-gold:hover {
+    background-color: #b8962e;
+    color: #000;
+}
+
+/* Hero */
+
+.hero {
+    min-height: 70vh;
+    background:
+        linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)),
+        url("https://images.unsplash.com/photo-1542751371-adc38448a05e");
+    background-size: cover;
+    background-position: center;
+}
+
+/* Cartes */
+
+.card img {
+    height: 200px;
+    object-fit: cover;
+}
+
+/* Responsive */
+
+@media (max-width: 576px) {
+    .hero h1 {
+        font-size: 2rem;
+    }
+}

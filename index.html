@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Yann Paul-Emmanuel Gaming Shop</title>
+
+    <!-- Bootstrap -->
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- CSS personnalisé -->
+
+    <link rel="stylesheet" href="CSS/style.css">
+</head>
+<body>
+
+<!-- Nav bar -->
+<header>
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top">
+        <div class="container">
+
+            <!-- Nom de la boutique -->
+
+            <a class="navbar-brand fw-bold text-gold" href="#">
+                Yann Paul-Emmanuel Gaming Shop
+            </a>
+
+            <!-- Bouton du menu mobile -->
+
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <!-- Liens de navigation -->
+
+            <div class="collapse navbar-collapse" id="menu">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="#presentation">La boutique</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#produits">Produits</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#footer">Contact</a></li>
+                </ul>
+            </div>
+
+        </div>
+    </nav>
+</header>
+
+<!-- Section Hero -->
+
+<section class="hero d-flex align-items-center text-center text-white">
+    <div class="container">
+        <h1 class="display-5 fw-bold">
+            Le gaming, en version premium
+        </h1>
+        <p class="lead">
+            Matériel - Performance - Style.
+        </p>
+        <a href="#produits" class="btn btn-gold btn-lg mt-3">
+            Découvrir les produits
+        </a>
+    </div>
+</section>
+
+<!-- Section Présentation -->
+
+<section id="presentation" class="py-5 bg-light">
+    <div class="container">
+        <div class="row align-items-center">
+
+            <!-- Texte -->
+
+            <div class="col-md-6">
+                <h2 class="fw-bold mb-3 text-gold">
+                    À propos de la boutique
+                </h2>
+                <p>
+                    <strong>Yann Paul-Emmanuel Gaming Shop</strong> est une boutique en ligne
+                    spécialisée dans les équipements gaming de haute qualité.
+                </p>
+                <p>
+                    Notre mission est de proposer aux passionnés de jeux vidéo
+                    du matériel performant, fiable et esthétique,
+                    adapté aussi bien aux joueurs débutants qu’aux professionnels.
+                </p>
+            </div>
+
+            <!-- Image illustrative -->
+
+            <div class="col-md-6 text-center">
+                <img src="Images/ChatGPT Image 17 janv. 2026, 14_19_52.png"
+                     alt="Gaming setup"
+                     class="img-fluid rounded shadow">
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<!-- Section produits -->
+
+<section id="produits" class="py-5 bg-dark">
+    <div class="container">
+
+        <h2 class="text-center text-white fw-bold mb-5">
+            Nos produits gaming
+        </h2>
+
+        <div class="row g-4">
+
+            <!-- Cartes produit -->
+
+            <div class="col-md-6 col-lg-3">
+                <div class="card h-100 shadow">
+                    <img src="Images/PC gamer.webp" class="card-img-top" alt="PC gamer">
+                    <div class="card-body text-center">
+                        <h5 class="card-title">PC gamer</h5>
+                        <p class="card-text">Performance ultime pour des graphismes époustouflants et une expérience de jeu immersive.</p>
+                        <a href="#" class="btn btn-gold">Acheter maintenant</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-6 col-lg-3">
+                <div class="card h-100 shadow">
+                    <img src="Images/Playstation 5.webp" class="card-img-top" alt="Playstation 5">
+                    <div class="card-body text-center">
+                        <h5 class="card-title">Playstation 5</h5>
+                        <p class="card-text">Console de nouvelle génération avec des jeux exclusifs et des temps de chargement ultra-rapides.</p>
+                        <a href="#" class="btn btn-gold">Acheter maintenant</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-6 col-lg-3">
+                <div class="card h-100 shadow">
+                    <img src="Images/Xbox series.webp" class="card-img-top" alt="Xbox series">
+                    <div class="card-body text-center">
+                        <h5 class="card-title">Xbox series</h5>
+                        <p class="card-text">Puissance de jeu exceptionnelle avec Xbox Game Pass pour des aventures sans fin.</p>
+                        <a href="#" class="btn btn-gold">Acheter maintenant</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-6 col-lg-3">
+                <div class="card h-100 shadow">
+                    <img src="Images/Manettes gaming.webp" class="card-img-top" alt="Manettes gaming">
+                    <div class="card-body text-center">
+                        <h5 class="card-title">Manettes gaming</h5>
+                        <p class="card-text">Contrôle total et précision pour une expérience de jeu optimale sur toutes les plateformes.</p>
+                        <a href="#" class="btn btn-gold">Acheter maintenant</a>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<!-- Footer -->
+
+<footer id="footer" class="bg-black text-white py-5">
+    <div class="container">
+        <div class="row">
+            <div class="col-md-6 text-center text-md-start">
+                <h3 class="text-gold mb-3">Contactez-nous</h3>
+                <p>Envoyez-nous un message pour toute question ou commande spéciale.</p>
+            </div>
+            <div class="col-md-6">
+                <form>
+                    <div class="mb-3">
+                        <label for="name" class="form-label">Nom</label>
+                        <input type="text" class="form-control" id="name" placeholder="Votre nom" required>
+                    </div>
+                    <div class="mb-3">
+                        <label for="email" class="form-label">Email</label>
+                        <input type="email" class="form-control" id="email" placeholder="votre.email@example.com" required>
+                    </div>
+                    <div class="mb-3">
+                        <label for="message" class="form-label">Message</label>
+                        <textarea class="form-control" id="message" rows="4" placeholder="Votre message..." required></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-gold">Envoyer</button>
+                </form>
+            </div>
+        </div>
+        <hr class="my-4">
+        <div class="text-center">
+            <p class="mb-1">© 2026 Yann Paul-Emmanuel Gaming Shop</p>
+            <small>Boutique gaming — Design responsive</small>
+        </div>
+    </div>
+</footer>
+
+<!-- JS Bootstrap -->
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
